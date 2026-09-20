@@ -1,4 +1,4 @@
-const follow = require("../Model/Follow");
+const follow = require("../Model/follow");
 
 // Follow user logic
 async function followUser(req, res) {
